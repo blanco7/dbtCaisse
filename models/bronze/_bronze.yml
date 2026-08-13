@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: brz_agences
+    description: "Copie brute des agences. Aucune transformation."
+  - name: brz_agents
+    description: "Copie brute des agents de crédit."
+  - name: brz_comptes
+    description: "Copie brute des comptes d'épargne."
+  - name: brz_membres
+    description: "Copie brute des membres."
+  - name: brz_prets
+    description: "Copie brute des prêts octroyés."

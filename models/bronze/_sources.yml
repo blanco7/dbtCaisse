@@ -1,0 +1,32 @@
+version: 2
+
+sources:
+  - name: caisse
+    schema: caisse
+    description: "Données brutes du système de caisse"
+
+    config:
+      freshness:
+        warn_after:
+          count: 12
+          period: hour
+        error_after:
+          count: 24
+          period: hour
+      loaded_at_field: extracted_at
+
+    tables:
+      - name: agences
+        description: "Données brutes des agences"
+
+      - name: agents
+        description: "Données brutes des agents"
+
+      - name: comptes
+        description: "Données brutes des comptes"
+
+      - name: membres
+        description: "Données brutes des membres"
+
+      - name: prets
+        description: "Données brutes des prêts"
